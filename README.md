@@ -1,19 +1,34 @@
-# Hello World
+# Calculador de Média - Flutter
 
-A new Flutter project created with FlutLab - https://flutlab.io
+Aplicativo desenvolvido em Flutter para cálculo da média de três notas de um aluno, com validação de dados e exibição do resultado na tela.
 
-## Getting Started
+---
 
-A few resources to get you started if this is your first Flutter project:
+## Funcionalidades
 
-- https://flutter.dev/docs/get-started/codelab
-- https://flutter.dev/docs/cookbook
+- Entrada de dados do aluno:
+  - Nome
+  - Email
+  - Nota 1, Nota 2, Nota 3
+- Validações:
+  - Campos obrigatórios
+  - Email válido
+  - Notas entre 0 e 10
+- Cálculo automático da média
+- Exibição formatada do resultado
+- Limpeza dos campos
 
-For help getting started with Flutter, view our
-https://flutter.dev/docs, which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
 
-## Getting Started: FlutLab - Flutter Online IDE
+## Estrutura do Projeto
 
-- How to use FlutLab? Please, view our https://flutlab.io/docs
-- Join the discussion and conversation on https://flutlab.io/residents
+```bash
+lib/
+├── main.dart
+├── models/
+│   └── student_average.dart
+├── services/
+│   └── average_calculator_service.dart
+└── ui/
+    └── home_page.dart
+```
